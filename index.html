@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UFO Archives Intelligence Database | UAID</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar" aria-label="Menú principal">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menú de navegación" />
+    <label for="nav-toggle" class="nav-hamburger" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-mark">◆</div>
+        <div class="logo-text">
+          <span class="logo-title">UAID</span>
+          <span class="logo-subtitle">Intelligence Database</span>
+        </div>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#hero" class="nav-link">Inicio</a></li>
+        <li><a href="#featured" class="nav-link">Casos Históricos</a></li>
+        <li><a href="#cia-section" class="nav-link">CIA Files</a></li>
+        <li><a href="#war-section" class="nav-link">War Department</a></li>
+        <li><a href="#timeline" class="nav-link">Timeline</a></li>
+        <li><a href="#intelligence" class="nav-link">Panel</a></li>
+      </ul>
+
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-background">
+      <img src="https://images.nasa.gov/resources/3719/sts-132-in-orbit/" alt="Earth from space" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+      <div class="stars"></div>
+      <div class="radar-rings"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-top-badge">
+        <span class="badge-icon">◈</span>
+        <span class="badge-text">CLASSIFIED ARCHIVE</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="title-line">UFO ARCHIVES</span>
+        <span class="title-line-secondary">Intelligence & Declassified Records</span>
+      </h1>
+
+      <p class="hero-subtitle">Más de 80 años de investigaciones, expedientes militares y documentos gubernamentales desclasificados.</p>
+
+      <div class="hero-stats">
+        <div class="stat-box" data-value="15000">
+          <span class="stat-num">15,000+</span>
+          <span class="stat-label">Informes</span>
+        </div>
+        <div class="stat-box" data-value="4500">
+          <span class="stat-num">4,500</span>
+          <span class="stat-label">Documentos CIA</span>
+        </div>
+        <div class="stat-box" data-value="2100">
+          <span class="stat-num">2,100+</span>
+          <span class="stat-label">War Dept.</span>
+        </div>
+        <div class="stat-box" data-value="80">
+          <span class="stat-num">80+</span>
+          <span class="stat-label">Años</span>
+        </div>
+      </div>
+
+      <a href="#featured" class="btn btn-explore">
+        <span class="btn-text">INICIAR EXPLORACIÓN</span>
+        <span class="btn-arrow">→</span>
+      </a>
+    </div>
+
+    <a href="#featured" class="scroll-indicator" aria-label="Ir a Casos Históricos">
+      <span class="scroll-dot"></span>
+    </a>
+  </section>
+
+  <!-- FEATURED CASES -->
+  <section class="featured-cases" id="featured">
+    <div class="section-header">
+      <h2>Casos Históricos Destacados</h2>
+      <p>Avistamientos y eventos verificados documentados por agencias gubernamentales</p>
+    </div>
+
+    <div class="cases-grid">
+      <article class="case-card" data-year="1561">
+        <div class="case-image">
+          <img src="Nuremerg.jpg" alt="Nürnberg 1561" />
+          <span class="case-badge">ARCHIVO HISTÓRICO</span>
+        </div>
+        <div class="case-content">
+          <h3>Incidente de Núremberg (1561)</h3>
+          <p class="case-year">14 de abril de 1561 · Núremberg, Sacro Imperio Romano Germánico</p>
+          <p class="case-org">Folleto ilustrado de Hans Glaser</p>
+          <p class="case-desc">Numerosos habitantes de Núremberg informaron haber observado en el cielo objetos con formas esféricas, cilíndricas y cruciformes, descritos en un folleto ilustrado por Hans Glaser. El hecho ha sido interpretado de distintas maneras, desde fenómenos atmosféricos hasta hipótesis relacionadas con objetos voladores no identificados, sin que exista una explicación definitiva.</p>
+          <p class="case-org">Estado: Documento histórico</p>
+          <p class="case-org">Clasificación: Archivo Histórico</p>
+        </div>
+      </article>
+
+      <article class="case-card" data-year="1947">
+        <div class="case-image">
+          <img src="Roswell.jpg" alt="Roswell Incident 1947" />
+          <span class="case-badge">DECLASSIFIED</span>
+        </div>
+        <div class="case-content">
+          <h3>Roswell Incident</h3>
+          <p class="case-year">1947 · New Mexico</p>
+          <p class="case-org">Fuerza Aérea de EE.UU.</p>
+          <p class="case-desc">El incidente OVNI más documentado de la historia. Objeto no identificado recuperado en Roswell, New Mexico.</p>
+        </div>
+      </article>
+
+      <article class="case-card" data-year="1952">
+        <div class="case-image">
+          <img src="Washington D.C. Sightings.jpg" alt="Washington DC UFO 1952" />
+          <span class="case-badge">CLASSIFIED</span>
+        </div>
+        <div class="case-content">
+          <h3>Washington D.C. Sightings</h3>
+          <p class="case-year">1952 · Washington D.C.</p>
+          <p class="case-org">CIA / Fuerza Aérea</p>
+          <p class="case-desc">Múltiples avistamientos sobre la capital estadounidense durante operaciones de reconocimiento.</p>
+        </div>
+      </article>
+
+      <article class="case-card" data-year="1980">
+        <div class="case-image">
+          <img src="Rendlesham Forest Incident.jpg" alt="Rendlesham Forest Incident" />
+          <span class="case-badge">DECLASSIFIED</span>
+        </div>
+        <div class="case-content">
+          <h3>Rendlesham Forest Incident</h3>
+          <p class="case-year">1980 · Suffolk, UK</p>
+          <p class="case-org">RAF / USAF</p>
+          <p class="case-desc">Avistamiento militar con múltiples testigos en base aérea británica bajo jurisdicción estadounidense.</p>
+        </div>
+      </article>
+
+      <article class="case-card" data-year="2004">
+        <div class="case-image">
+          <img src="Nimitz Encounter.jpg" alt="Nimitz Encounter 2004" />
+          <span class="case-badge">UAP REPORT</span>
+        </div>
+        <div class="case-content">
+          <h3>Nimitz Encounter</h3>
+          <p class="case-year">2004 · Pacific Ocean</p>
+          <p class="case-org">Marina Estadounidense</p>
+          <p class="case-desc">Encuentro con objeto UAP verificado por pilotos de la Armada frente a USS Nimitz.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CIA ARCHIVES -->
+  <section class="cia-section" id="cia-section">
+    <div class="section-header">
+      <h2>CIA Classified Archives</h2>
+      <p>Expedientes desclasificados de la Central de Inteligencia</p>
+    </div>
+
+    <div class="cia-files">
+      <details class="cia-file">
+        <summary>
+          <div class="file-code">CIA-UFO-1954-047</div>
+          <h3>Project Sign - Preliminary Report</h3>
+          <div class="file-header">
+            <span class="file-date">15 JUL 1954</span>
+            <span class="file-status">DECLASSIFIED</span>
+          </div>
+        </summary>
+        <div class="file-expanded">
+          <p>Investigación inicial sobre objetos voladores no identificados detectados en territorio estadounidense.</p>
+          <div class="file-details">
+            <span class="detail">Classification: SECRET</span>
+            <span class="detail">Pages: 24</span>
+          </div>
+          <button class="btn-access">Acceder al Archivo</button>
+        </div>
+      </details>
+
+      <details class="cia-file">
+        <summary>
+          <div class="file-code">CIA-UFO-1966-083</div>
+          <h3>Condon Committee Analysis</h3>
+          <div class="file-header">
+            <span class="file-date">03 MAR 1966</span>
+            <span class="file-status">DECLASSIFIED</span>
+          </div>
+        </summary>
+        <div class="file-expanded">
+          <p>Análisis de la Universidad de Colorado sobre fenómenos aéreos no identificados.</p>
+          <div class="file-details">
+            <span class="detail">Classification: CONFIDENTIAL</span>
+            <span class="detail">Pages: 56</span>
+          </div>
+          <button class="btn-access">Acceder al Archivo</button>
+        </div>
+      </details>
+
+      <details class="cia-file">
+        <summary>
+          <div class="file-code">CIA-UFO-1973-112</div>
+          <h3>Ohio UFO Wave Documentation</h3>
+          <div class="file-header">
+            <span class="file-date">22 OCT 1973</span>
+            <span class="file-status">DECLASSIFIED</span>
+          </div>
+        </summary>
+        <div class="file-expanded">
+          <p>Documentación de la ola de avistamientos en Ohio en 1973 con múltiples testigos.</p>
+          <div class="file-details">
+            <span class="detail">Classification: TOP SECRET</span>
+            <span class="detail">Pages: 38</span>
+          </div>
+          <button class="btn-access">Acceder al Archivo</button>
+        </div>
+      </details>
+
+      <details class="cia-file">
+        <summary>
+          <div class="file-code">CIA-UFO-1989-205</div>
+          <h3>Belgium UFO Sightings Analysis</h3>
+          <div class="file-header">
+            <span class="file-date">11 NOV 1989</span>
+            <span class="file-status">DECLASSIFIED</span>
+          </div>
+        </summary>
+        <div class="file-expanded">
+          <p>Análisis coordinado de avistamientos sobre Bélgica con fuerzas aéreas europeas.</p>
+          <div class="file-details">
+            <span class="detail">Classification: RESTRICTED</span>
+            <span class="detail">Pages: 42</span>
+          </div>
+          <button class="btn-access">Acceder al Archivo</button>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- WAR DEPARTMENT ARCHIVES -->
+  <section class="war-section" id="war-section">
+    <div class="section-header">
+      <h2>War Department Records</h2>
+      <p>Archivos históricos militares y reportes de investigación</p>
+    </div>
+
+    <div class="war-grid">
+      <article class="war-record">
+        <div class="war-header">
+          <span class="military-seal">⊙</span>
+          <span class="war-classification">TOP SECRET</span>
+        </div>
+        <h3>Aerial Observation Reports</h3>
+        <p class="war-date">1947-1952 · United States Army</p>
+        <p>Registros oficiales de observaciones aéreas en territorio estadounidense.</p>
+        <div class="war-meta">
+          <span>📋 124 reports</span>
+          <span>🎯 Geographic: Multi-State</span>
+        </div>
+      </article>
+
+      <article class="war-record">
+        <div class="war-header">
+          <span class="military-seal">⊙</span>
+          <span class="war-classification">CLASSIFIED</span>
+        </div>
+        <h3>Radar Tracking Documentation</h3>
+        <p class="war-date">1953-1960 · USAF Air Defense Command</p>
+        <p>Reportes técnicos de detección radar de objetos de vuelo desconocido.</p>
+        <div class="war-meta">
+          <span>📊 89 events</span>
+          <span>📡 Coverage: Continental US</span>
+        </div>
+      </article>
+
+      <article class="war-record">
+        <div class="war-header">
+          <span class="military-seal">⊙</span>
+          <span class="war-classification">DECLASSIFIED</span>
+        </div>
+        <h3>Intercept Communications</h3>
+        <p class="war-date">1961-1970 · US Army Signal Corps</p>
+        <p>Transcripciones de comunicaciones militares relacionadas con avistamientos.</p>
+        <div class="war-meta">
+          <span>📞 156 logs</span>
+          <span>🎙 Duration: 2,847 hrs</span>
+        </div>
+      </article>
+
+      <article class="war-record">
+        <div class="war-header">
+          <span class="military-seal">⊙</span>
+          <span class="war-classification">DECLASSIFIED</span>
+        </div>
+        <h3>Investigative Summaries</h3>
+        <p class="war-date">1971-1980 · Department of Defense</p>
+        <p>Resúmenes ejecutivos de investigaciones interdepartamentales.</p>
+        <div class="war-meta">
+          <span>📝 72 summaries</span>
+          <span>👥 Multi-Agency</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE TIMELINE -->
+  <section class="timeline" id="timeline">
+    <div class="section-header">
+      <h2>Historical Timeline</h2>
+      <p>Cronología de investigaciones OVNI de 1947 a la actualidad</p>
+    </div>
+
+    <div class="timeline-container">
+      <div class="timeline-track"></div>
+      
+      <div class="timeline-events">
+        <details class="timeline-event">
+          <summary>
+            <span class="timeline-marker"></span>
+            <div class="event-card">
+              <h3>Incidente de Núremberg</h3>
+              <p>1561</p>
+            </div>
+          </summary>
+          <div class="event-expanded">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Nuremberg_1561_broadside.jpg/400px-Nuremberg_1561_broadside.jpg" alt="Nürnberg 1561">
+            <h4>Incidente de Núremberg 1561</h4>
+            <p>Numerosos habitantes de Núremberg informaron haber observado objetos con formas esféricas, cilíndricas y cruciformes, descritos en un folleto ilustrado por Hans Glaser. El hecho se ha interpretado de distintas maneras, desde fenómenos atmosféricos hasta posibles objetos voladores no identificados, sin una explicación definitiva.</p>
+            <span class="org-badge">Folleto ilustrado de Hans Glaser</span>
+          </div>
+        </details>
+
+        <details class="timeline-event">
+          <summary>
+            <span class="timeline-marker"></span>
+            <div class="event-card">
+              <h3>Roswell Incident</h3>
+              <p>1947</p>
+            </div>
+          </summary>
+          <div class="event-expanded">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Roswell_UFO_Incident.jpeg/400px-Roswell_UFO_Incident.jpeg" alt="Roswell">
+            <h4>Roswell UFO Incident</h4>
+            <p>El incidente más famoso: recuperación de objeto no identificado en Roswell, New Mexico. Documento oficial desclasificado.</p>
+            <span class="org-badge">U.S. Army Air Forces</span>
+          </div>
+        </details>
+
+        <details class="timeline-event">
+          <summary>
+            <span class="timeline-marker"></span>
+            <div class="event-card">
+              <h3>Project Sign</h3>
+              <p>1948</p>
+            </div>
+          </summary>
+          <div class="event-expanded">
+            <h4>Project Sign - Iniciado</h4>
+            <p>La Fuerza Aérea inicia investigación oficial sobre objetos voladores no identificados como posible amenaza de seguridad.</p>
+            <span class="org-badge">U.S. Air Force</span>
+          </div>
+        </details>
+
+        <details class="timeline-event">
+          <summary>
+            <span class="timeline-marker"></span>
+            <div class="event-card">
+              <h3>Project Grudge</h3>
+              <p>1951</p>
+            </div>
+          </summary>
+          <div class="event-expanded">
+            <h4>Project Grudge - Transición</h4>
+            <p>Sign es reemplazado por Grudge con enfoque en desacreditar reportes de OVNI.</p>
+            <span class="org-badge">USAF</span>
+          </div>
+        </details>
+
+        <details class="timeline-event">
+          <summary>
+            <span class="timeline-marker"></span>
+            <div class="event-card">
+              <h3>Project Blue Book</h3>
+              <p>1952</p>
+            </div>
+          </summary>
+          <div class="event-expanded">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/UFO_Over_Washington_DC_1952.jpg/400px-UFO_Over_Washington_DC_1952.jpg" alt="Blue Book">
+            <h4>Project Blue Book - El Mayor Estudio</h4>
+            <p>Proyecto oficial más extenso que investigó 12,618 casos OVNI entre 1952 y 1969.</p>
+            <span class="org-badge">USAF Project</span>
+          </div>
+        </details>
+
+        <details class="timeline-event">
+          <summary>
+            <span class="timeline-marker"></span>
+            <div class="event-card">
+              <h3>Rendlesham</h3>
+              <p>1980</p>
+            </div>
+          </summary>
+          <div class="event-expanded">
+            <img src="rendlesham.jpg" alt="Rendlesham">
+            <h4>Rendlesham Forest Incident</h4>
+            <p>Avistamiento militar verificado en base aérea británica. Múltiples testigos y equipamiento técnico detectó el objeto.</p>
+            <span class="org-badge">RAF / USAF</span>
+          </div>
+        </details>
+
+        <details class="timeline-event">
+          <summary>
+            <span class="timeline-marker"></span>
+            <div class="event-card">
+              <h3>Nimitz Incident</h3>
+              <p>2004</p>
+            </div>
+          </summary>
+          <div class="event-expanded">
+            <img src="nimitz.jpg" alt="Nimitz">
+            <h4>USS Nimitz UAP Encounter</h4>
+            <p>Pilotos navales reportan encuentro cercano con objeto UAP de tecnología desconocida.</p>
+            <span class="org-badge">U.S. Navy</span>
+          </div>
+        </details>
+
+        <details class="timeline-event">
+          <summary>
+            <span class="timeline-marker"></span>
+            <div class="event-card">
+              <h3>Modern UAP Reports</h3>
+              <p>2024</p>
+            </div>
+          </summary>
+          <div class="event-expanded">
+            <h4>UAP Transparency Initiative</h4>
+            <p>Divulgación oficial de documentos y testimonios sobre Fenómenos Aéreos No Identificados (UAP).</p>
+            <span class="org-badge">Multi-Agency</span>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTELLIGENCE PANEL -->
+  <section class="intelligence-panel" id="intelligence">
+    <div class="section-header">
+      <h2>Intelligence Operations Center</h2>
+      <p>Panel de control de actividad de archivos en tiempo real</p>
+    </div>
+
+    <div class="panel-grid">
+      <div class="panel-card">
+        <div class="panel-header">
+          <h3>Documentos Procesados</h3>
+          <span class="status-indicator active"></span>
+        </div>
+        <div class="panel-value">15,420</div>
+        <div class="panel-chart">
+          <div class="bar" style="height: 40%"></div>
+          <div class="bar" style="height: 65%"></div>
+          <div class="bar" style="height: 35%"></div>
+          <div class="bar" style="height: 80%"></div>
+          <div class="bar" style="height: 55%"></div>
+        </div>
+        <p>Documentos catalogados en el archive central</p>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-header">
+          <h3>Casos Activos</h3>
+          <span class="status-indicator active"></span>
+        </div>
+        <div class="panel-value">247</div>
+        <div class="panel-chart">
+          <div class="pie" style="--percentage: 35%"></div>
+        </div>
+        <p>Investigaciones en progreso</p>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-header">
+          <h3>Organismos</h3>
+          <span class="status-indicator active"></span>
+        </div>
+        <div class="panel-value">7</div>
+        <div class="org-list">
+          <div class="org-item">CIA</div>
+          <div class="org-item">FBI</div>
+          <div class="org-item">NSA</div>
+          <div class="org-item">USAF</div>
+        </div>
+        <p>Agencias colaborando</p>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-header">
+          <h3>Últimos Agregados</h3>
+          <span class="status-indicator active"></span>
+        </div>
+        <div class="panel-value">324</div>
+        <div class="panel-timeline">
+          <div class="timeline-dot"></div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-dot"></div>
+        </div>
+        <p>Expedientes cargados este mes</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>UFO Archives Intelligence Database</h4>
+        <p>Portal oficial de investigaciones históricas y documentos gubernamentales desclasificados sobre fenómenos aéreos no identificados.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#featured">Casos Históricos</a></li>
+          <li><a href="#cia-section">Archivos CIA</a></li>
+          <li><a href="#timeline">Línea Temporal</a></li>
+          <li><a href="#intelligence">Panel de Control</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Políticas</h4>
+        <ul>
+          <li><a href="#">Aviso Legal</a></li>
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Términos de Uso</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 UFO Archives Intelligence Database. Investigación histórica y documentación oficial.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
